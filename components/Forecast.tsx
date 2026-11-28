@@ -104,7 +104,7 @@ export function Forecast() {
 
         <footer className={`${label} ${chrome} mt-3 flex items-center justify-between gap-4 text-ink-faint`}>
           <span>{room.tagline}</span>
-          <a href="https://scenestudio.corsw.in" className="transition-colors hover:text-ink">
+          <a href="https://scenestudio.corsw.com" className="transition-colors hover:text-ink">
             Scene
           </a>
         </footer>
