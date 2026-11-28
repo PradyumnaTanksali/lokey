@@ -16,7 +16,7 @@ Two rooms, one player.
 Audio comes from the YouTube IFrame API. **The player is visible on purpose and
 must stay that way** — see the compliance note below before changing it.
 
-A sample build by [Scene](https://scenestudio.corsw.in).
+A sample build by [Scene](https://scenestudio.corsw.com).
 
 ## Stack
 
@@ -174,6 +174,6 @@ cold start, which exhausts the quota instead. Cache reads.
 
 ## Deploy
 
-Vercel (team `corsw`), at [lokey.corsw.in](https://lokey.corsw.in). `main` is
+Vercel (team `corsw`), at [lokey.corsw.com](https://lokey.corsw.com). `main` is
 production, deployed with the CLI from a clean `git archive` of `main` — the
 project is not git-connected.

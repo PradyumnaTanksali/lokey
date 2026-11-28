@@ -112,7 +112,7 @@ export function Stage() {
           <Link href="/forecast" className="transition-colors hover:text-ink">
             Forecast →
           </Link>
-          <a href="https://scenestudio.corsw.in" className="transition-colors hover:text-ink">
+          <a href="https://scenestudio.corsw.com" className="transition-colors hover:text-ink">
             Scene
           </a>
         </footer>
